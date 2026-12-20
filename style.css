@@ -215,3 +215,8 @@ h2{font-size:24px}article{padding:12px 0}article p{font-size:13px}#experience h2
 .scene{max-width:none}.card{height:calc(100svh - 145px - env(safe-area-inset-bottom))}
 }
 @media print{.card .front b{margin:0}.card .front output{font-size:13px}}
+.story div{max-width:68ch}
+.story .label{font-size:12px;letter-spacing:1.5px;margin:4px 0 10px}
+.story p+p{margin-top:.8em}
+.story p:last-child{font-weight:600;border-left:3px solid var(--red);padding-left:14px}
+@media(max-width:600px){.story p{font-size:15px;line-height:1.65}.story .label:before{width:22px}}
