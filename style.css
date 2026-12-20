@@ -123,11 +123,11 @@ small{font:bold 13px monospace;letter-spacing:2px}
 em,.card output{justify-self:end}
 .card output{font-size:15px}
 .front b{font-size:clamp(16px,1.45vw,23px)}
-.track,i{grid-column:1/-1}
+.track{grid-column:1/-1}
 .track{background:#52514a;clip-path:inset(0 round 2px)}
 .track:before{content:'';display:block;height:100%;width:var(--score);background:repeating-linear-gradient(90deg,#ff573c 0 10px,#c83620 10px 12px);animation:fill .9s var(--delay) both;transform-origin:left}
-i{display:grid;place-items:center;position:relative;min-height:0;container-type:size;isolation:isolate}
-i:before{content:'';position:absolute;width:83cqmin;aspect-ratio:1;border-radius:50%;border:1px dashed #e8d7aa55;background:repeating-linear-gradient(-45deg,#e9dbb310 0 1px,transparent 1px 5px);z-index:-1}
+.front > i{display:grid;place-items:center;position:relative;min-height:0;container-type:size;isolation:isolate}
+.front > i:before{content:'';position:absolute;width:83cqmin;aspect-ratio:1;border-radius:50%;border:1px dashed #e8d7aa55;background:repeating-linear-gradient(-45deg,#e9dbb310 0 1px,transparent 1px 5px);z-index:-1}
 .art{position:absolute;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 6px 4px #0007)}
 .rooster img{animation:peck 2.8s infinite;transform-origin:bottom}
 .bowl img{animation:shake 3s infinite}
